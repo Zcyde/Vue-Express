@@ -1,0 +1,52 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+}
+
+.header {
+  background: #111;
+  color: #fff;
+  padding: 1rem;
+  text-align: center;
+}
+
+.movies-container {
+  display: flex;
+  flex-wrap: wrap;      /* allow items to wrap to the next line */
+  justify-content: center;
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+.movie-card {
+  flex: 0 0 calc(20% - 1.5rem); /* 5 per row (100% ÷ 5) */
+  max-width: calc(20% - 1.5rem);
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.movie-card:hover {
+  transform: scale(1.05);
+}
+
+.poster {
+  width: 100%;
+  height: 270px; /* keep your fixed height */
+  object-fit: cover;
+}
+
+.movie-card h3 {
+  margin: 0.5rem;
+  font-size: 1rem;
+}
+  
+.footer {
+  background: #eee;
+  padding: 1rem;
+  text-align: center;
+}
